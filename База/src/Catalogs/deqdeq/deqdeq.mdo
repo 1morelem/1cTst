@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bac03b2d-aab8-48d5-a2c4-39a311b10ea5">
+  <producedTypes>
+    <objectType typeId="b6ebb49d-5e0c-4743-abdc-7c5c6f439b43" valueTypeId="60f413c6-68de-414b-85af-3282d7ae40ec"/>
+    <refType typeId="8a8979fe-a74e-4740-ac16-fafdd1aa6bfc" valueTypeId="d05c5cfc-331a-43c1-8501-7a8a8883557a"/>
+    <selectionType typeId="56911b79-fee8-4c57-aa68-e52dbcbf130c" valueTypeId="65297b97-6ced-4a78-8825-e70880e3d82d"/>
+    <listType typeId="acdefc61-14a4-4b04-9da8-b7c78de9dfea" valueTypeId="18e998c4-23c3-4bc9-9769-6d432d222bc0"/>
+    <managerType typeId="65569ad6-c2c7-4dd6-b811-872b0f0b47e3" valueTypeId="673c9212-6687-4dd6-ba89-f59de75823b5"/>
+  </producedTypes>
+  <name>deqdeq</name>
+  <synonym>
+    <key>ru</key>
+    <value>Deqdeq</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.deqdeq.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.deqdeq.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
