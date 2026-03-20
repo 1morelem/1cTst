@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="541c8b4c-f3cc-49b9-8329-d5bfd0ad821d">
+  <producedTypes>
+    <objectType typeId="69a3293b-28ff-472f-91b7-414f22ba69ca" valueTypeId="4ad4c9da-0844-4260-9dda-9e3d226cd1ae"/>
+    <refType typeId="1e295ee5-19a9-4903-bf87-ca70482d91d7" valueTypeId="11fb4a63-13c9-4973-8c39-5e53c183e8da"/>
+    <selectionType typeId="265a25a1-8ea1-439c-942c-6286a4ad7d11" valueTypeId="d07429e6-15ca-48a2-88a6-12da72337df5"/>
+    <listType typeId="c44a74e4-0d41-421b-8d5b-fdb4bc897dc0" valueTypeId="0ec0b1d4-3c96-497d-9577-6034a2e4d78d"/>
+    <managerType typeId="a39fe900-d3e7-48d9-859c-0056c69e9a0d" valueTypeId="96a87015-08a4-468b-a4ba-b5c3a7f57192"/>
+  </producedTypes>
+  <name>Автогааааз</name>
+  <synonym>
+    <key>ru</key>
+    <value>Автогааааз</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Автогааааз.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Автогааааз.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
